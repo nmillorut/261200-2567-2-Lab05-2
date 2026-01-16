@@ -19,6 +19,20 @@ public class User {
         return name;
     }
 
+    public boolean isBirthday() {
+        LocalDate today = LocalDate.now();
+        return today.getMonth() == dob.getMonth();
+    }
+    public LocalDate getDob() {
+        return dob;
+    }
+
+    public void displayHappyBirthday() {
+        if (isBirthday()) {
+            System.out.println("สุขสันต์วันเกิด " + this.name + "!");
+        }
+    }
+
     public void displayInfo() {
         System.out.println("Name: " + name);
         System.out.println("Date of Birth: " + dob);

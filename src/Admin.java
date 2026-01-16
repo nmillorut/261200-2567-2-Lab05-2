@@ -15,6 +15,15 @@ public class Admin extends User {
         super.displayInfo();
         System.out.println("User type: admin.");
     }
+    public void displayHappyBirthday() {
+        int age = LocalDate.now().getYear() - getDob().getYear();
+
+        if (isBirthday()) {
+            System.out.println(
+                    "Happy birthday " + getName() + "! You are " + age + "!"
+            );
+        }
+    }
 
     public void displayInfo(boolean full) {
         if (full) {

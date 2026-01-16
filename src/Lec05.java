@@ -1,14 +1,16 @@
 public static void main(String[] args) {
 
     // User john
-    User john = new User("John", 1954, 2, 18);
+    User john = new User("John", 1957, 1, 16);
     john.displayInfo();
+    john.displayHappyBirthday();
 
     System.out.println("\n");
 
     // Admin nicolas
-    Admin nicolas = new Admin("Nicolas", 1964, 1, 7);
+    Admin nicolas = new Admin("Nicolas", 1964, 1, 16);
     nicolas.displayInfo();
+    nicolas.displayHappyBirthday();
 
     System.out.println("\n");
 
